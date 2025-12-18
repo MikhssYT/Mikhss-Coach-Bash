@@ -1,18 +1,18 @@
 # 🏆 Mikhss Coach Sportif - PERFORMANCE
 
-## 📝 Description
+##  Description
 Application de coaching "Elite" en Bash pour automatiser le suivi sportif (BMR, Macros, Programmes).
 
-## 🛠 Pré-requis
+##  Pré-requis
 - Système Linux/Ubuntu.
 - Utilitaire `bc` installé (`sudo apt install bc`).
 
-## ⚙️ Installation & Usage
+##  Installation & Usage
 1. `git clone [TON_LIEN_GITHUB]`
 2. `chmod +x coach_muscu.sh`
 3. `./coach_muscu.sh Mikhss`
 
 **Mot de passe : Mikhss**
 
-## 👤 Auteur
+##  Auteur
 [Peres Mikhael] - Recherche d'alternance.
