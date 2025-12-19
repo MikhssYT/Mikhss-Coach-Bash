@@ -8,7 +8,7 @@ Application de coaching "Elite" en Bash pour automatiser le suivi sportif (BMR, 
 - Utilitaire `bc` installé (`sudo apt install bc`).
 
 ##  Installation & Usage
-1. `git clone [TON_LIEN_GITHUB]`
+1. `git clone (https://github.com/MikhssYT/Mikhss-Coach-Bash)`
 2. `chmod +x coach_muscu.sh`
 3. `./coach_muscu.sh Mikhss`
 
